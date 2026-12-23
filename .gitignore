@@ -1,0 +1,29 @@
+# Local credentials and environment-specific settings
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local scan configuration
+sonar-project.properties
+
+# Generated reports and caches
+.scannerwork/
+reports/
+.vscode/
+**/.scannerwork/
+**/.sonarlint/
+**/reports/
+**/coverage/
+**/htmlcov/
+**/.coverage
+**/coverage.xml
+**/aggregated_profile.html
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/dist/
+**/build/
+**/*.db

@@ -1,0 +1,8 @@
+# Kept in git but not uploaded to Vercel (not needed to build or serve the site).
+coverage/
+src/**/*.test.ts
+src/**/*.test.tsx
+src/test/
+vitest.config.ts
+sonar-project.properties
+.scannerwork/

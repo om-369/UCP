@@ -1,0 +1,14 @@
+# Kept in git but left out of the Heroku slug: not needed to run the app.
+tests/
+test.py
+scripts/
+public/
+QUICKSTART.html
+README.md
+readme.txt
+.env.example
+coverage.xml
+.coverage
+htmlcov/
+reports/
+.scannerwork/

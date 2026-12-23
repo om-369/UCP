@@ -1,0 +1,45 @@
+[project]
+name = "ucp-client"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=45",
+    "babel>=2.18.0",
+    "fastapi>=0.141.1",
+    "geoip2>=5.4.0",
+    "httpx>=0.28.1",
+    "mcp[cli]>=2.2.0",
+    "openai>=3.24.0",
+    "psycopg[binary,pool]>=3.2",
+    "python-dotenv>=1.2.3",
+    "python-multipart>=0.0.18",
+    "ucp-sdk>=0.5.0",
+    "uvicorn>=0.52.4",
+    "pyinstrument",
+]
+
+
+[tool.sonar]
+projectKey = "UCP_MCP"
+projectName = "UCP Client (backend)"
+# New code is judged from the last version change: bump this to start a new baseline.
+projectVersion = "1.0"
+sources = "."
+exclusions = ".venv/**,__pycache__/**,.scannerwork/**,.ruff_cache/**,.idea/**,.pytest_cache/**,tests/**,test.py,*.db"
+tests = "tests"
+python.coverage.reportPaths = "coverage.xml"
+python.version = "3.11"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+source = ["."]
+omit = [".venv/*", "tests/*", "test.py", "scripts/*"]   # scripts/: developer tools (the latency profiler)
